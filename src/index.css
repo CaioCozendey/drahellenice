@@ -1,0 +1,12 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth} body{@apply bg-white font-corpo text-tinta antialiased} section[id]{scroll-margin-top:6rem}
+:focus-visible{outline:3px solid #A4533B;outline-offset:3px}
+.forma{border-radius:999px 999px 2rem 2rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@layer components{
+ .btn{@apply inline-flex items-center justify-center rounded-lg bg-mar px-6 py-3 font-bold text-white transition hover:opacity-90}
+ .btn-terra{@apply btn bg-terra text-white}
+ .btn-linha{@apply btn border border-mar/30 bg-white text-mar}
+ .campo{@apply mt-1 w-full rounded-lg border border-mar/20 bg-white px-3 py-2}
+ .cartao{@apply rounded-xl border border-mar/10 bg-white shadow-sm}
+}

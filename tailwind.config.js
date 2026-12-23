@@ -1,0 +1,1 @@
+export default { content:['./index.html','./src/**/*.jsx'], theme:{ extend:{ colors:{ mar:'#12394A', tinta:'#1F2D35', terra:'#A4533B', menta:'#EAF1EF', areia:'#FAF7F2' }, fontFamily:{ display:['Fraunces','serif'], corpo:['Figtree','sans-serif'] } } } }
